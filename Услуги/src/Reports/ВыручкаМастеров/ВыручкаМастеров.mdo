@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="70f0569d-ec8a-42d0-944e-8a2fa15b72b1">
+  <producedTypes>
+    <objectType typeId="f93dcd70-ece1-4fef-8786-7ecb3726e764" valueTypeId="74407716-310f-48fb-9e1e-dc22188d3185"/>
+    <managerType typeId="3c116314-e6d6-43c4-a328-8902ec809765" valueTypeId="8d695972-63cd-4d44-886a-8c5ad7932889"/>
+  </producedTypes>
+  <name>ВыручкаМастеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выручка мастеров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВыручкаМастеров.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="1006406f-e5c7-4767-b032-af76cd7eb8bb">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

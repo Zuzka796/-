@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cai:ClientApplicationInterface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cai="http://g5.1c.ru/v8/dt/cai">
+  <top xsi:type="cai:CaiPanel" id="bae5b26d-94fa-4146-9fd4-b1385c8ee51a" name="SectionPanel" displayType="PictureAndText"/>
+  <top xsi:type="cai:CaiPanel" id="10f9b78f-9265-47e3-8ce6-24120c5867be" name="FavoritePanel"/>
+  <top xsi:type="cai:CaiPanel" id="994ef509-7960-4672-b02a-26edcf8dac57" name="FunctionsPanel"/>
+  <bottom xsi:type="cai:CaiPanel" id="8a14b5db-c049-4466-9f19-d1421bdf40f5" name="OpenedPanel"/>
+  <bottom xsi:type="cai:CaiPanel" id="1242b007-7cd1-4493-98d6-be53a5f801ef" name="HistoryPanel"/>
+</cai:ClientApplicationInterface>
